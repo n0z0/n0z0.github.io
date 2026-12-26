@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/gh/crootjs/ 'sha256-N4mh2R+phAsJu9N4htTwZ42gj2Hd4FPPoHQSVzP9qdA='; style-src 'self' https://cdn.jsdelivr.net/gh/crootjs/; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asesmen kesiapan audit privasi dan keamanan</title>
+  <meta name="description" content="Ukur kesiapan audit perusahaan dengan 24 butir di delapan bidang. Jawaban hanya disimpan di browser Anda.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://n0z0.if.co.id/audit-privasi/asesmen.html">
+  <link rel="icon" href="/favicon.ico">
+  <script src="integrity.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/croot.min.css" integrity="sha384-v8Bg9eZatSnD/biv+IcSD1I50aisi+PtMFh4rMFvBA28vG8f/iOhwZPboxMjOUDO" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/ui.min.css" integrity="sha384-MeQp+az6IfcyAOhWy8hPoFK+aTDguNPk+Me9NRmlyBTBgNk1B1PXLxRIWOinvhGS" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/element.js" integrity="sha384-QdRmS3UfvrnbrG6wLhQKCnzAMhN21ncpN8yTzUVpCpsih5wS546q8mWXAbYINveq">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/storage.js" integrity="sha384-2tZVW6UGqWQn4mAT60sS+MuNDR4wue/Ko7snxYMvbG8npqGu4Nhyq8ayXLzgx3oS">
+  <script type="module" src="asesmen.js"></script>
+</head>
+<body>
+  <a class="lewati" href="#isi">Langsung ke isi</a>
+  <header class="container nav situs-kepala">
+    <strong><a href="./">n0z0 Audit Privasi &amp; Keamanan</a></strong>
+    <nav aria-label="Utama"><ul>
+      <li><a href="./">Program</a></li>
+      <li><a href="materi.html">Materi</a></li>
+      <li><a href="asesmen.html" aria-current="page">Asesmen</a></li>
+      <li><a href="kuis.html">Kuis</a></li>
+      <li><a href="regulasi.html">Regulasi</a></li>
+    </ul></nav>
+  </header>
+
+  <main id="isi">
+    <div class="container bagian">
+      <h1>Asesmen kesiapan audit</h1>
+      <p class="lead">Jawab 24 butir berdasarkan bukti yang bisa ditunjukkan hari ini. Pilih “Ada, terbukti” hanya bila buktinya dapat dibuka dalam hitungan menit.</p>
+      <p class="catatan">Jawaban disimpan di browser ini selama 90 hari dan tidak dikirim ke mana pun. Di komputer bersama, hapus jawaban setelah selesai.</p>
+      <noscript><p class="alert warning">Asesmen membutuhkan JavaScript.</p></noscript>
+
+      <div class="asesmen">
+        <form id="form-asesmen">
+          <div id="daftar-soal"></div>
+        </form>
+        <aside class="ringkasan" aria-labelledby="judul-ringkasan">
+          <h2 id="judul-ringkasan">Nilai kesiapan</h2>
+          <p class="nilai" id="nilai-total">–</p>
+          <p id="jumlah-terjawab" role="status"></p>
+          <ul class="per-bidang" id="per-bidang"></ul>
+          <p class="cluster">
+            <button type="button" id="unduh">Unduh CSV</button>
+            <button type="button" class="secondary" id="cetak">Cetak</button>
+            <button type="button" class="secondary" id="hapus">Hapus jawaban</button>
+          </p>
+          <p class="catatan" id="status-simpan" role="status"></p>
+          <p class="catatan">Terbukti bernilai 2, sebagian 1, belum 0. Butir yang tidak berlaku tidak dihitung.</p>
+        </aside>
+      </div>
+
+      <section aria-labelledby="judul-celah">
+        <h2 id="judul-celah">Celah yang perlu didahulukan</h2>
+        <p>Kewajiban undang-undang diurutkan lebih dulu, lalu praktik baik dari standar. Nilai ini alat bantu diskusi, bukan pernyataan kepatuhan.</p>
+        <ol class="celah" id="celah"></ol>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container site-footer">
+    <p>n0z0. Materi edukasi, bukan nasihat hukum. Diperiksa 27 Desember 2026.</p>
+    <ul>
+      <li><a href="regulasi.html#sumber">Sumber</a></li>
+      <li><a href="/">Beranda n0z0</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

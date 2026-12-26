@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/gh/crootjs/ 'sha256-N4mh2R+phAsJu9N4htTwZ42gj2Hd4FPPoHQSVzP9qdA='; style-src 'self' https://cdn.jsdelivr.net/gh/crootjs/; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Materi audit privasi dan keamanan</title>
+  <meta name="description" content="Enam modul audit privasi dan keamanan: dasar, ruang lingkup, risiko, bukti, temuan, serta insiden dan tindak lanjut. Dilengkapi mode presentasi.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://n0z0.if.co.id/audit-privasi/materi.html">
+  <link rel="icon" href="/favicon.ico">
+  <script src="integrity.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/croot.min.css" integrity="sha384-v8Bg9eZatSnD/biv+IcSD1I50aisi+PtMFh4rMFvBA28vG8f/iOhwZPboxMjOUDO" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/ui.min.css" integrity="sha384-MeQp+az6IfcyAOhWy8hPoFK+aTDguNPk+Me9NRmlyBTBgNk1B1PXLxRIWOinvhGS" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/element.min.js" integrity="sha384-6N+HI8HAMAoIP/QFZna5dQ5InvK/mipiijjWEWJIiJOX/simqIO4fLvZSQMbUp9f">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/tabs.min.js" integrity="sha384-8UXYE1K35t5Wj7ryZj4bZUR0RF4NfZAe+PboEou44QDZcKSLLAtzvkbVnn1QR6bE">
+  <script type="module" src="materi.js"></script>
+</head>
+<body>
+  <a class="lewati" href="#isi">Langsung ke isi</a>
+  <header class="container nav situs-kepala">
+    <strong><a href="./">n0z0 Audit Privasi &amp; Keamanan</a></strong>
+    <nav aria-label="Utama"><ul>
+      <li><a href="./">Program</a></li>
+      <li><a href="materi.html" aria-current="page">Materi</a></li>
+      <li><a href="asesmen.html">Asesmen</a></li>
+      <li><a href="kuis.html">Kuis</a></li>
+      <li><a href="regulasi.html">Regulasi</a></li>
+    </ul></nav>
+  </header>
+
+  <main id="isi">
+    <div class="container materi">
+      <nav class="daftar-isi" aria-label="Daftar modul">
+        <ol>
+          <li><a href="#modul-1">1. Dasar</a></li>
+          <li><a href="#modul-2">2. Ruang lingkup</a></li>
+          <li><a href="#modul-3">3. Risiko dan kontrol</a></li>
+          <li><a href="#modul-4">4. Bukti</a></li>
+          <li><a href="#modul-5">5. Temuan</a></li>
+          <li><a href="#modul-6">6. Insiden dan tindak lanjut</a></li>
+        </ol>
+        <button type="button" id="mulai-presentasi">Mode presentasi</button>
+      </nav>
+
+      <div>
+        <header class="materi-pembuka">
+          <h1>Materi pelatihan</h1>
+          <p class="lead">Dalam mode presentasi, setiap topik menjadi satu slide. Contoh perusahaan dan angka di dalamnya adalah rekaan.</p>
+        </header>
+
+        <article class="modul" id="modul-1">
+          <header><h2>Modul 1. Dasar</h2><p>45 menit. Hasil: klasifikasi data unit kerja.</p></header>
+
+          <section class="topik">
+            <h3>Data bisa aman tetapi tetap melanggar privasi</h3>
+            <p>Keamanan informasi menjaga kerahasiaan, keutuhan, dan ketersediaan data. Privasi mengatur apakah data pribadi itu boleh diproses, untuk tujuan apa, dan berapa lama.</p>
+            <p>Contoh: basis data pelanggan terenkripsi dan aksesnya dibatasi, tetapi nomor teleponnya dipakai untuk promosi tanpa dasar pemrosesan. Keamanannya baik, privasinya gagal. Karena itu kedua audit perlu dijalankan bersama.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Data spesifik membutuhkan pelindungan lebih ketat</h3>
+            <p>UU 27/2022 Pasal 4 membagi data pribadi menjadi dua kelompok.</p>
+            <div class="table-wrap" role="region" aria-label="Jenis data pribadi" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Spesifik</th><th scope="col">Umum</th></tr></thead>
+                <tbody>
+                  <tr><td>Data dan informasi kesehatan</td><td>Nama lengkap</td></tr>
+                  <tr><td>Data biometrik dan genetika</td><td>Jenis kelamin</td></tr>
+                  <tr><td>Catatan kejahatan</td><td>Agama</td></tr>
+                  <tr><td>Data anak</td><td>Status perkawinan</td></tr>
+                  <tr><td>Data keuangan pribadi</td><td>Kombinasi data yang mengidentifikasi seseorang</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="catatan">Daftar umum di atas diringkas. Data spesifik juga dapat ditetapkan oleh peraturan lain.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Tentukan dulu siapa pengendali dan siapa prosesor</h3>
+            <p>Pengendali menentukan tujuan dan mengendalikan pemrosesan. Prosesor memproses data atas nama pengendali. Satu perusahaan bisa menjalankan kedua peran untuk kegiatan yang berbeda.</p>
+            <p>Perusahaan yang memakai vendor penggajian tetap menjadi pengendali data karyawannya. Selama vendor bekerja sesuai instruksi, tanggung jawabnya tetap pada perusahaan (Pasal 51).</p>
+            <div class="latihan"><p><b>Latihan, 15 menit.</b> Tulis lima jenis data pribadi yang dipegang unit Anda. Tandai mana yang spesifik, lalu tentukan peran perusahaan untuk masing-masing.</p></div>
+          </section>
+        </article>
+
+        <article class="modul" id="modul-2">
+          <header><h2>Modul 2. Ruang lingkup</h2><p>60 menit. Hasil: peta satu alur data.</p></header>
+
+          <section class="topik">
+            <h3>Audit berjalan dalam lima tahap</h3>
+            <ol class="urutan">
+              <li><strong>Rencana</strong><span>Tetapkan tujuan, kriteria, ruang lingkup, tim, dan jadwal.</span></li>
+              <li><strong>Pemahaman</strong><span>Petakan proses, sistem, data, dan pihak ketiga.</span></li>
+              <li><strong>Pengujian</strong><span>Kumpulkan bukti, lalu bandingkan dengan kriteria.</span></li>
+              <li><strong>Pelaporan</strong><span>Konfirmasi fakta dengan pemilik proses dan terbitkan temuan.</span></li>
+              <li><strong>Tindak lanjut</strong><span>Uji ulang perbaikan sebelum temuan ditutup.</span></li>
+            </ol>
+            <p>Auditor tidak menguji pekerjaannya sendiri. Kalau tim internal terlalu kecil untuk independen, pakai unit lain atau pihak luar.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Ruang lingkup yang baik menyebut batasnya</h3>
+            <div class="bandingkan">
+              <blockquote><b>Terlalu luas</b><br>“Audit pelindungan data perusahaan.”</blockquote>
+              <blockquote><b>Bisa dikerjakan</b><br>“Pemrosesan data pelamar dan karyawan di kantor pusat, Januari–Juni, pada sistem HR dan vendor penggajian. Data pelanggan tidak termasuk.”</blockquote>
+            </div>
+            <p>Sebutkan proses, lokasi, periode, sistem, pihak ketiga, dan hal yang dikecualikan. Dahulukan proses yang memegang data spesifik, berskala besar, atau pernah mengalami insiden.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Ikuti datanya dari masuk sampai dimusnahkan</h3>
+            <p>Pilih satu jenis data, lalu ajukan enam pertanyaan ini di setiap perpindahannya.</p>
+            <ol>
+              <li>Data apa yang dikumpulkan, dan dari siapa?</li>
+              <li>Untuk tujuan apa, dan apa dasar pemrosesannya?</li>
+              <li>Di sistem mana data disimpan, dan di negara mana?</li>
+              <li>Siapa yang dapat melihat atau mengubahnya?</li>
+              <li>Kepada siapa data dibagikan?</li>
+              <li>Kapan dan bagaimana data dimusnahkan?</li>
+            </ol>
+            <p>Jawabannya menjadi isi rekaman kegiatan pemrosesan, atau RoPA, yang diwajibkan Pasal 31.</p>
+            <div class="latihan"><p><b>Latihan, 25 menit.</b> Petakan perjalanan satu CV pelamar, dari formulir lamaran sampai dihapus. Tandai setiap salinan yang tidak punya pemilik.</p></div>
+          </section>
+        </article>
+
+        <article class="modul" id="modul-3">
+          <header><h2>Modul 3. Risiko dan kontrol</h2><p>75 menit. Hasil: tiga risiko teratas.</p></header>
+
+          <section class="topik">
+            <h3>Nilai risiko dari kemungkinan dan dampaknya</h3>
+            <p>Hitung dampak bagi subjek data, bukan hanya kerugian perusahaan. Ubah kedua pilihan untuk melihat posisinya.</p>
+            <div class="pilihan-risiko">
+              <div>
+                <label for="kemungkinan">Kemungkinan</label>
+                <select id="kemungkinan">
+                  <option value="1">1, sangat jarang</option>
+                  <option value="2">2, jarang</option>
+                  <option value="3">3, mungkin</option>
+                  <option value="4" selected>4, sering</option>
+                  <option value="5">5, hampir pasti</option>
+                </select>
+              </div>
+              <div>
+                <label for="dampak">Dampak bagi subjek data</label>
+                <select id="dampak">
+                  <option value="1">1, tidak berarti</option>
+                  <option value="2">2, gangguan kecil</option>
+                  <option value="3">3, kerugian terbatas</option>
+                  <option value="4" selected>4, kerugian serius</option>
+                  <option value="5">5, sulit dipulihkan</option>
+                </select>
+              </div>
+            </div>
+            <p id="hasil-risiko" role="status"></p>
+            <div class="table-wrap" role="region" aria-label="Matriks risiko" tabindex="0">
+              <table class="matriks">
+                <thead><tr><th scope="col"><span class="visually-hidden">Kemungkinan</span></th><th scope="col">Dampak 1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th></tr></thead>
+                <tbody id="isi-matriks"></tbody>
+              </table>
+            </div>
+            <p class="catatan">Baris menunjukkan kemungkinan. Batas tingkat di sini adalah contoh; pakai selera risiko yang disetujui direksi Anda.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Tujuh keadaan memicu penilaian dampak</h3>
+            <p>Pasal 34 mewajibkan penilaian dampak (DPIA) untuk pemrosesan berisiko tinggi, termasuk:</p>
+            <ol>
+              <li>keputusan otomatis yang berakibat hukum atau berdampak signifikan;</li>
+              <li>pemrosesan data spesifik;</li>
+              <li>pemrosesan dalam skala besar;</li>
+              <li>evaluasi, penskoran, atau pemantauan sistematis;</li>
+              <li>pencocokan atau penggabungan kelompok data;</li>
+              <li>penggunaan teknologi baru;</li>
+              <li>pemrosesan yang membatasi pelaksanaan hak subjek data.</li>
+            </ol>
+            <p>Kerjakan DPIA sebelum pemrosesan dimulai, lalu tinjau kembali saat risikonya berubah.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Pakai standar sebagai daftar periksa, bukan tujuan</h3>
+            <div class="table-wrap" role="region" aria-label="Standar pendukung" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Standar</th><th scope="col">Gunanya dalam audit</th></tr></thead>
+                <tbody>
+                  <tr><td>ISO/IEC 27001:2022</td><td>Sistem manajemen keamanan informasi. Annex A berisi 93 kontrol: 37 organisasi, 8 orang, 14 fisik, 34 teknologi.</td></tr>
+                  <tr><td>ISO/IEC 27701:2025</td><td>Sistem manajemen privasi. Edisi 2025 dapat diterapkan tanpa ISO/IEC 27001.</td></tr>
+                  <tr><td>ISO 19011:2026</td><td>Panduan cara mengaudit sistem manajemen, termasuk audit jarak jauh.</td></tr>
+                  <tr><td>NIST CSF 2.0</td><td>Enam fungsi untuk melaporkan keamanan ke direksi: Govern, Identify, Protect, Detect, Respond, Recover.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Sertifikat tidak membuktikan kepatuhan pada UU PDP. Periksa apakah ruang lingkup sertifikat mencakup proses yang diaudit.</p>
+            <div class="latihan"><p><b>Latihan, 30 menit.</b> Dari peta alur data modul 2, tulis tiga risiko teratas. Beri nilai, tentukan pemiliknya, dan pilih satu kontrol untuk masing-masing.</p></div>
+          </section>
+        </article>
+
+        <article class="modul" id="modul-4">
+          <header><h2>Modul 4. Bukti</h2><p>60 menit. Hasil: rencana uji satu kontrol.</p></header>
+
+          <section class="topik">
+            <h3>Uji rancangan kontrol dulu, baru pelaksanaannya</h3>
+            <p>Rancangan menjawab apakah kontrol ini cukup bila dijalankan. Pelaksanaan menjawab apakah kontrol ini memang dijalankan sepanjang periode audit. Kekuatan bukti biasanya meningkat dalam urutan ini:</p>
+            <ol class="urutan">
+              <li><strong>Keterangan</strong><span>Wawancara dengan pelaksana. Perlu didukung bukti lain.</span></li>
+              <li><strong>Pengamatan</strong><span>Melihat proses berjalan. Hanya berlaku pada saat diamati.</span></li>
+              <li><strong>Dokumen</strong><span>Log, tiket, atau konfigurasi yang diambil dari sistem asal.</span></li>
+              <li><strong>Uji ulang</strong><span>Auditor menjalankan sendiri kontrol itu dan membandingkan hasilnya.</span></li>
+            </ol>
+          </section>
+
+          <section class="topik">
+            <h3>Ambil sampel dari populasi yang lengkap</h3>
+            <ol>
+              <li>Minta populasi dari sumber yang independen, misalnya daftar karyawan keluar dari HR dan bukan dari TI.</li>
+              <li>Cocokkan jumlahnya sebelum memilih sampel.</li>
+              <li>Pilih sampel secara acak, lalu tambahkan kasus berisiko tinggi sebagai kelompok terpisah.</li>
+              <li>Catat cara memilihnya supaya orang lain bisa mengulang.</li>
+            </ol>
+            <p>Bukti audit sering memuat data pribadi. Samarkan yang tidak diperlukan, simpan di tempat terbatas, dan tetapkan tanggal pemusnahannya.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Setiap peran akan ditanya hal yang berbeda</h3>
+            <p>Jawab sesuai yang benar-benar dikerjakan, dan tunjukkan buktinya. “Saya tidak tahu, tetapi saya bisa carikan” adalah jawaban yang baik.</p>
+            <div role="tablist" id="tab-peran" aria-label="Peran">
+              <button type="button" role="tab" id="tab-karyawan" aria-controls="panel-karyawan" aria-selected="true">Karyawan</button>
+              <button type="button" role="tab" id="tab-hr" aria-controls="panel-hr" aria-selected="false">HR</button>
+              <button type="button" role="tab" id="tab-ti" aria-controls="panel-ti" aria-selected="false">TI</button>
+              <button type="button" role="tab" id="tab-direksi" aria-controls="panel-direksi" aria-selected="false">Direksi</button>
+            </div>
+            <div role="tabpanel" id="panel-karyawan" aria-labelledby="tab-karyawan">
+              <ul>
+                <li>Ke mana Anda melapor bila menerima email mencurigakan atau salah kirim data?</li>
+                <li>Bagaimana Anda mengirim berkas berisi data pelanggan ke pihak luar?</li>
+                <li>Apakah Anda pernah berbagi kata sandi atau kode OTP dengan rekan kerja?</li>
+                <li>Di mana Anda menyimpan salinan data untuk pekerjaan sehari-hari?</li>
+              </ul>
+            </div>
+            <div role="tabpanel" id="panel-hr" aria-labelledby="tab-hr" hidden>
+              <ul>
+                <li>Berapa lama data pelamar yang tidak diterima disimpan?</li>
+                <li>Siapa saja yang dapat membuka hasil pemeriksaan kesehatan?</li>
+                <li>Bagaimana dan kapan TI diberi tahu saat karyawan keluar?</li>
+                <li>Perjanjian apa yang mengikat vendor penggajian dan asuransi?</li>
+              </ul>
+            </div>
+            <div role="tabpanel" id="panel-ti" aria-labelledby="tab-ti" hidden>
+              <ul>
+                <li>Tunjukkan daftar akun admin dan siapa yang menyetujuinya.</li>
+                <li>Berapa umur kerentanan kritis tertua yang belum ditambal?</li>
+                <li>Kapan terakhir kali cadangan data berhasil dipulihkan?</li>
+                <li>Log apa yang mencatat akses ke data pribadi, dan siapa yang membacanya?</li>
+              </ul>
+            </div>
+            <div role="tabpanel" id="panel-direksi" aria-labelledby="tab-direksi" hidden>
+              <ul>
+                <li>Risiko privasi mana yang sudah Anda terima secara sadar?</li>
+                <li>Seberapa sering laporan privasi dan keamanan dibahas di rapat direksi?</li>
+                <li>Siapa yang memutuskan pemberitahuan insiden di luar jam kerja?</li>
+                <li>Apakah pejabat pelindungan data dapat melapor langsung kepada Anda?</li>
+              </ul>
+            </div>
+            <div class="latihan"><p><b>Latihan, 20 menit.</b> Pilih satu kontrol dari modul 3. Tulis populasinya, cara memilih sampel, bukti yang diminta, dan hasil yang dianggap gagal.</p></div>
+          </section>
+        </article>
+
+        <article class="modul" id="modul-5">
+          <header><h2>Modul 5. Temuan</h2><p>60 menit. Hasil: satu lembar temuan.</p></header>
+
+          <section class="topik">
+            <h3>Temuan yang lengkap menjawab lima pertanyaan</h3>
+            <ol class="urutan">
+              <li><strong>Kriteria</strong><span>Apa yang seharusnya terjadi? Sebut pasal, kebijakan, atau kontrolnya.</span></li>
+              <li><strong>Kondisi</strong><span>Apa yang ditemukan? Sebut jumlah, populasi, dan periode.</span></li>
+              <li><strong>Penyebab</strong><span>Mengapa terjadi? Cari kelemahan proses, bukan nama orang.</span></li>
+              <li><strong>Dampak</strong><span>Apa akibatnya bagi subjek data dan perusahaan?</span></li>
+              <li><strong>Rekomendasi</strong><span>Apa yang menghilangkan penyebabnya?</span></li>
+            </ol>
+          </section>
+
+          <section class="topik">
+            <h3>Fakta yang bisa diperiksa mencegah perdebatan</h3>
+            <div class="bandingkan">
+              <blockquote><b>Lemah</b><br>“Pengelolaan persetujuan pelanggan belum optimal dan perlu ditingkatkan.”</blockquote>
+              <blockquote><b>Kuat</b><br>“Dari 40 pelanggan yang menarik persetujuan pada Mei, 9 masih menerima email promosi setelah 3×24 jam. Vendor email menerima daftar penarikan seminggu sekali. Kriteria: Pasal 40.”</blockquote>
+            </div>
+            <p>Konfirmasikan fakta dengan pemilik proses sebelum laporan terbit. Mereka boleh tidak setuju pada tingkat risikonya, tetapi faktanya harus disepakati.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Direksi membaca halaman pertama</h3>
+            <p>Susun ringkasan eksekutif satu halaman dengan urutan berikut.</p>
+            <ol>
+              <li>Kesimpulan: apakah kontrol memadai untuk ruang lingkup ini?</li>
+              <li>Jumlah temuan per tingkat risiko.</li>
+              <li>Dua atau tiga temuan yang butuh keputusan, beserta biayanya bila diketahui.</li>
+              <li>Batasan audit, termasuk hal yang tidak dapat diuji.</li>
+            </ol>
+            <p>Laporkan juga kontrol yang berjalan baik. Temuan berisiko kritis disampaikan saat ditemukan, tanpa menunggu laporan akhir.</p>
+            <div class="latihan"><p><b>Latihan, 25 menit.</b> Tulis satu temuan lengkap dari hasil uji modul 4. Tukar dengan kelompok lain dan coret setiap kata yang tidak bisa dibuktikan.</p></div>
+          </section>
+        </article>
+
+        <article class="modul" id="modul-6">
+          <header><h2>Modul 6. Insiden dan tindak lanjut</h2><p>60 menit. Hasil: rencana aksi 90 hari.</p></header>
+
+          <section class="topik">
+            <h3>Waktu pemberitahuan insiden hanya 3×24 jam</h3>
+            <p>Pasal 46 mewajibkan pemberitahuan tertulis kepada subjek data dan lembaga. Isinya paling sedikit data yang terungkap, kapan dan bagaimana terungkap, serta upaya penanganan dan pemulihannya. Berikut contoh target internal agar tenggat itu tercapai.</p>
+            <ol class="urutan">
+              <li><strong>Jam 0–4</strong><span>Laporan diterima, waktu dicatat, tim insiden aktif, bukti diamankan.</span></li>
+              <li><strong>Jam 4–24</strong><span>Batasi kebocoran. Tentukan data dan jumlah orang yang terdampak.</span></li>
+              <li><strong>Jam 24–48</strong><span>Tim hukum dan pejabat pelindungan data menilai kewajiban. Draf pemberitahuan siap.</span></li>
+              <li><strong>Jam 48–72</strong><span>Direksi menyetujui, pemberitahuan dikirim, bukti kirim disimpan.</span></li>
+            </ol>
+            <p class="catatan">Hitungan resmi menurut ringkasan PP 33/2026 dimulai saat kegagalan diketahui secara pasti, patut, dan wajar. Cocokkan dengan naskah resminya. Target di atas sengaja memakai titik mulai yang lebih awal.</p>
+          </section>
+
+          <section class="topik">
+            <h3>Semua karyawan punya tugas saat insiden</h3>
+            <ul>
+              <li>Laporkan segera, walau belum yakin. Laporan keliru lebih murah daripada laporan terlambat.</li>
+              <li>Jangan menghapus email, log, atau berkas yang terkait.</li>
+              <li>Putuskan perangkat dari jaringan bila tim insiden memintanya. Jangan memasang ulang sistem sendiri.</li>
+              <li>Jangan membahas insiden di media sosial atau grup pribadi.</li>
+            </ul>
+          </section>
+
+          <section class="topik">
+            <h3>Temuan ditutup setelah perbaikannya diuji</h3>
+            <p>Setiap temuan punya satu pemilik, satu tenggat, dan satu bukti penyelesaian. Auditor menguji ulang dengan sampel baru setelah perbaikan berjalan cukup lama.</p>
+            <ol class="urutan">
+              <li><strong>30 hari</strong><span>Tutup paparan yang sedang terjadi. Tetapkan pemilik untuk semua temuan.</span></li>
+              <li><strong>60 hari</strong><span>Perbaiki proses dan perjanjian vendor. Latih pelaksananya.</span></li>
+              <li><strong>90 hari</strong><span>Uji ulang, laporkan sisa risiko ke direksi, jadwalkan audit berikutnya.</span></li>
+            </ol>
+            <div class="latihan"><p><b>Latihan, 25 menit.</b> Isi <a href="asesmen.html">asesmen</a>, ambil lima celah teratas, lalu tetapkan pemilik, tenggat, dan bukti selesai untuk masing-masing.</p></div>
+          </section>
+        </article>
+      </div>
+    </div>
+
+    <div class="kendali-presentasi" role="group" aria-label="Kendali presentasi">
+      <p id="posisi-slide" role="status"></p>
+      <div class="cluster">
+        <button type="button" class="secondary" id="slide-selesai">Selesai</button>
+        <button type="button" class="secondary" id="slide-sebelum">Sebelumnya</button>
+        <button type="button" id="slide-berikut">Berikutnya</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container site-footer">
+    <p>n0z0. Materi edukasi, bukan nasihat hukum. Diperiksa 27 Desember 2026.</p>
+    <ul>
+      <li><a href="regulasi.html#sumber">Sumber</a></li>
+      <li><a href="/">Beranda n0z0</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

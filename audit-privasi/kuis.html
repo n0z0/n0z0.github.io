@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/gh/crootjs/ 'sha256-N4mh2R+phAsJu9N4htTwZ42gj2Hd4FPPoHQSVzP9qdA='; style-src 'self' https://cdn.jsdelivr.net/gh/crootjs/; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis audit privasi dan keamanan</title>
+  <meta name="description" content="Sepuluh soal kasus untuk menguji pemahaman setelah pelatihan audit privasi dan keamanan.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://n0z0.if.co.id/audit-privasi/kuis.html">
+  <link rel="icon" href="/favicon.ico">
+  <script src="integrity.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/croot.min.css" integrity="sha384-v8Bg9eZatSnD/biv+IcSD1I50aisi+PtMFh4rMFvBA28vG8f/iOhwZPboxMjOUDO" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/ui.min.css" integrity="sha384-MeQp+az6IfcyAOhWy8hPoFK+aTDguNPk+Me9NRmlyBTBgNk1B1PXLxRIWOinvhGS" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/element.min.js" integrity="sha384-6N+HI8HAMAoIP/QFZna5dQ5InvK/mipiijjWEWJIiJOX/simqIO4fLvZSQMbUp9f">
+  <script type="module" src="kuis.js"></script>
+</head>
+<body>
+  <a class="lewati" href="#isi">Langsung ke isi</a>
+  <header class="container nav situs-kepala">
+    <strong><a href="./">n0z0 Audit Privasi &amp; Keamanan</a></strong>
+    <nav aria-label="Utama"><ul>
+      <li><a href="./">Program</a></li>
+      <li><a href="materi.html">Materi</a></li>
+      <li><a href="asesmen.html">Asesmen</a></li>
+      <li><a href="kuis.html" aria-current="page">Kuis</a></li>
+      <li><a href="regulasi.html">Regulasi</a></li>
+    </ul></nav>
+  </header>
+
+  <main id="isi">
+    <div class="container bagian">
+      <h1>Kuis akhir pelatihan</h1>
+      <p class="lead">Sepuluh soal kasus. Jawab semuanya, lalu periksa untuk membaca penjelasannya. Batas lulus 8 dari 10.</p>
+      <noscript><p class="alert warning">Kuis membutuhkan JavaScript.</p></noscript>
+      <div class="hasil" id="hasil-kuis" tabindex="-1" hidden>
+        <h2 id="skor"></h2>
+        <button type="button" class="secondary" id="ulangi">Ulangi kuis</button>
+      </div>
+      <form id="form-kuis">
+        <div id="soal-kuis"></div>
+        <button type="submit">Periksa jawaban</button>
+      </form>
+      <p class="catatan">Nilai tidak disimpan dan tidak dikirim ke mana pun.</p>
+    </div>
+  </main>
+
+  <footer class="container site-footer">
+    <p>n0z0. Materi edukasi, bukan nasihat hukum. Diperiksa 27 Desember 2026.</p>
+    <ul>
+      <li><a href="regulasi.html#sumber">Sumber</a></li>
+      <li><a href="/">Beranda n0z0</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
