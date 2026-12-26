@@ -46,8 +46,11 @@ p, li, dd { max-width: 70ch; }
 .bagian { padding-block: clamp(2rem, 5vw, 4rem); }
 .lewati { position: absolute; left: -999px; }
 .lewati:focus { left: 1rem; top: 0.5rem; z-index: 2; padding: 0.5rem 1rem; background: var(--croot-surface); }
-.nav strong a { color: inherit; }
+.merek { margin: 0; }
+.merek strong { margin-right: 0.4rem; font-size: 1.6rem; letter-spacing: -0.03em; }
+.merek a { color: inherit; }
 .nav ul { column-gap: clamp(0.7rem, 2vw, 1.25rem); }
+.nav a[aria-current="true"] { font-weight: 700; }
 .nav ul a { display: inline-block; padding-block: 0.6rem; }
 
 /* Beranda */
@@ -60,6 +63,14 @@ p, li, dd { max-width: 70ch; }
 .lembar dt { padding: 0.7rem 1rem; font-weight: 600; background: var(--bidang); }
 .lembar dd { margin: 0; padding: 0.7rem 1rem; }
 .temuan figcaption { margin-top: 0.6rem; font-size: 0.9rem; color: var(--croot-muted); }
+/* Layanan */
+.bagian-judul { padding-top: clamp(2rem, 5vw, 4rem); }
+.layanan { margin: 0; }
+.layanan > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 0.5rem clamp(1.5rem, 5vw, 4rem); padding-block: 1.5rem; border-top: 1px solid var(--croot-border); }
+.layanan dt { font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
+.layanan dd { margin: 0; }
+.layanan dd > :last-child { margin-bottom: 0; }
+.berlatar { background: var(--bidang); }
 .pita { background: var(--pita); color: var(--pita-teks); }
 .pita .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem clamp(1.5rem, 5vw, 4rem); align-items: center; padding-block: 2rem; }
 .pita .tanggal { margin: 0; font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 700; line-height: 1.1; }
@@ -146,7 +157,7 @@ p, li, dd { max-width: 70ch; }
 #tabel-regulasi table { min-width: 46rem; }
 
 @media (max-width: 60rem) {
-    .pembuka, .pita .container, .materi, .asesmen { grid-template-columns: minmax(0, 1fr); }
+    .pembuka, .pita .container, .layanan > div, .materi, .asesmen { grid-template-columns: minmax(0, 1fr); }
     .daftar-isi, .ringkasan { position: static; }
     .ringkasan { order: 2; max-height: none; }
 }
