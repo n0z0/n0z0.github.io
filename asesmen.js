@@ -75,7 +75,7 @@ function perbarui() {
     const jawaban = bacaJawaban();
     const terjawab = Object.keys(jawaban).length;
     const total = persen(SEMUA, jawaban);
-    setInnerText("nilai-total", total === null ? "–" : `${total}%`);
+    setInnerText("nilai-total", total === null ? "Belum ada" : `${total}%`);
     setInnerText("jumlah-terjawab", `${terjawab} dari ${SEMUA.length} butir terjawab`);
     setInner("per-bidang", BIDANG.map(b => {
         const nilai = persen(SEMUA.filter(s => s.id[0] === b.kode), jawaban);

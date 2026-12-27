@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self' https://cdn.jsdelivr.net/gh/crootjs/; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privasi situs ini | n0z0</title>
+  <meta name="description" content="Data apa yang terlibat saat Anda membuka situs n0z0, di mana tempatnya, dan cara memeriksanya sendiri.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Privasi situs ini | n0z0">
+  <meta property="og:description" content="Data apa yang terlibat saat Anda membuka situs n0z0, di mana tempatnya, dan cara memeriksanya sendiri.">
+  <meta property="og:url" content="https://n0z0.if.co.id/privasi.html">
+  <meta property="og:image" content="https://n0z0.if.co.id/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="n0z0, audit privasi dan keamanan, dengan contoh matriks temuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://n0z0.if.co.id/privasi.html">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/croot.min.css" integrity="sha384-v8Bg9eZatSnD/biv+IcSD1I50aisi+PtMFh4rMFvBA28vG8f/iOhwZPboxMjOUDO" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/ui.min.css" integrity="sha384-MeQp+az6IfcyAOhWy8hPoFK+aTDguNPk+Me9NRmlyBTBgNk1B1PXLxRIWOinvhGS" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="lewati" href="#isi">Langsung ke isi</a>
+  <header class="container nav situs-kepala">
+    <p class="merek"><strong><a href="./">n0z0</a></strong> <span class="muted">Audit privasi dan keamanan</span></p>
+    <nav aria-label="Utama"><ul>
+      <li><a href="./#produk">Produk</a></li>
+      <li><a href="pelatihan.html">Pelatihan</a></li>
+      <li><a href="asesmen.html">Asesmen</a></li>
+      <li><a href="contoh-laporan.html">Laporan</a></li>
+      <li><a href="regulasi.html">Regulasi</a></li>
+    </ul></nav>
+  </header>
+
+  <main id="isi">
+    <div class="container bagian">
+      <h1>Privasi situs ini</h1>
+      <p class="lead">n0z0 tidak meminta, menerima, atau menyimpan data pribadi Anda lewat situs ini.</p>
+      <div class="table-wrap" role="region" aria-label="Data yang terlibat" tabindex="0">
+        <table class="kartu">
+          <thead><tr><th scope="col">Data</th><th scope="col">Tempatnya</th><th scope="col">Dipakai untuk</th><th scope="col">Berapa lama</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Jawaban asesmen</th><td data-label="Tempatnya">Penyimpanan lokal di browser Anda</td><td data-label="Dipakai untuk">Melanjutkan asesmen yang belum selesai</td><td data-label="Berapa lama">90 hari sejak perubahan terakhir, atau sampai Anda menekan “Hapus jawaban”</td></tr>
+            <tr><th scope="row">Jawaban kuis</th><td data-label="Tempatnya">Memori halaman</td><td data-label="Dipakai untuk">Menghitung nilai</td><td data-label="Berapa lama">Hilang saat halaman ditutup</td></tr>
+            <tr><th scope="row">Alamat IP dan jenis browser</th><td data-label="Tempatnya">GitHub Pages dan jsDelivr</td><td data-label="Dipakai untuk">Mengirim halaman dan pustaka CrootJS ke browser Anda</td><td data-label="Berapa lama">Mengikuti kebijakan kedua layanan itu</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section class="dua-kolom bagian">
+        <div>
+          <h2>Yang tidak ada di situs ini</h2>
+          <ul>
+            <li>Cookie dan analitik.</li>
+            <li>Iklan atau piksel pelacak.</li>
+            <li>Akun dan formulir yang mengirim data.</li>
+            <li>Font atau video dari pihak ketiga.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Cara memeriksanya sendiri</h2>
+          <ol>
+            <li>Buka alat pengembang di browser, lalu tab Network.</li>
+            <li>Muat ulang halaman. Permintaan hanya menuju n0z0.if.co.id dan cdn.jsdelivr.net. Pengecualiannya <a href="/winy/">halaman Winy</a>, yang menanyakan nomor versi terbaru ke api.github.com.</li>
+            <li>Isi asesmen. Tidak ada permintaan baru yang terkirim.</li>
+            <li>Lihat Content-Security-Policy di sumber halaman. Browser menolak sumber lain di luar daftar itu.</li>
+          </ol>
+        </div>
+      </section>
+
+      <h2>Layanan pihak ketiga</h2>
+      <ul>
+        <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Pernyataan privasi GitHub</a></li>
+        <li><a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net">Kebijakan privasi jsDelivr</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="kaki">
+    <div class="container">
+      <div>
+        <p class="merek"><strong><a href="./">n0z0</a></strong></p>
+        <p>Produk audit privasi dan keamanan.</p>
+        <p class="catatan">Isi situs ini bukan nasihat hukum. Diperiksa 27 Desember 2026.</p>
+      </div>
+      <nav aria-label="Produk">
+        <h2>Produk</h2>
+        <ul><li><a href="./#produk">Isi n0z0</a></li><li><a href="contoh-laporan.html">Contoh laporan</a></li><li><a href="/winy/">Winy</a></li><li><a href="asesmen.html">Asesmen kesiapan</a></li></ul>
+      </nav>
+      <nav aria-label="Pelatihan">
+        <h2>Pelatihan</h2>
+        <ul><li><a href="pelatihan.html">Program</a></li><li><a href="materi.html">Materi</a></li><li><a href="kuis.html">Kuis</a></li></ul>
+      </nav>
+      <nav aria-label="Rujukan">
+        <h2>Rujukan</h2>
+        <ul><li><a href="regulasi.html">Regulasi</a></li><li><a href="regulasi.html#sumber">Sumber</a></li><li><a href="privasi.html">Privasi situs ini</a></li></ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

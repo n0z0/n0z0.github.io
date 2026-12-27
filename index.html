@@ -12,6 +12,11 @@
   <meta property="og:title" content="n0z0: audit privasi dan keamanan">
   <meta property="og:description" content="Audit privasi dan keamanan informasi untuk perusahaan yang memegang data pribadi, beserta pelatihan, asesmen kesiapan, dan rujukan UU PDP.">
   <meta property="og:url" content="https://n0z0.if.co.id/">
+  <meta property="og:image" content="https://n0z0.if.co.id/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="n0z0, audit privasi dan keamanan, dengan contoh matriks temuan">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://n0z0.if.co.id/">
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crootjs/lib@0.0.43/croot.min.css" integrity="sha384-v8Bg9eZatSnD/biv+IcSD1I50aisi+PtMFh4rMFvBA28vG8f/iOhwZPboxMjOUDO" crossorigin="anonymous">
@@ -26,6 +31,7 @@
       <li><a href="./#produk">Produk</a></li>
       <li><a href="pelatihan.html">Pelatihan</a></li>
       <li><a href="asesmen.html">Asesmen</a></li>
+      <li><a href="contoh-laporan.html">Laporan</a></li>
       <li><a href="regulasi.html">Regulasi</a></li>
     </ul></nav>
   </header>
@@ -69,7 +75,7 @@
           <dt>Audit privasi</dt>
           <dd>
             <p>Memeriksa apakah pemrosesan data pribadi sesuai dengan UU 27/2022: dasar pemrosesan, hak subjek data, retensi, vendor, dan transfer ke luar negeri.</p>
-            <p><b>Yang Anda terima:</b> peta alur data, daftar celah terhadap pasal UU, dan lembar temuan.</p>
+            <p><b>Yang Anda terima:</b> peta alur data, daftar celah terhadap pasal UU, dan lembar temuan seperti di <a href="contoh-laporan.html">contoh laporan</a>.</p>
           </dd>
         </div>
         <div>
@@ -89,8 +95,65 @@
       </dl>
     </section>
 
-    <section class="berlatar" aria-labelledby="judul-cara">
+    <section class="container bagian winy" id="winy" aria-labelledby="judul-winy">
+      <div>
+        <h2 id="judul-winy">Winy, untuk Windows yang lebih privat</h2>
+        <p>Program gratis dan terbuka untuk Windows 10 dan 11. Winy mematikan pengiriman data diagnostik Windows, Edge, dan Office, lalu menyediakan pengganti ringan untuk taskbar, pencarian file, dan Task Manager.</p>
+        <ul>
+          <li>Winy tidak punya telemetri. Kapan ia memakai jaringan <a href="https://github.com/n0z0/winy/blob/main/CODE_SIGNING.md#privacy">ditulis terbuka</a>.</li>
+          <li>Pengaturan telemetri yang lama disimpan dulu, jadi bisa dikembalikan.</li>
+          <li>Update otomatis dicek tanda tangannya sebelum dipasang.</li>
+        </ul>
+        <p><b>Sebelum memasang:</b> Winy mengubah bagian penting Windows dan file .exe-nya belum memakai code signing. Coba dulu di mesin virtual atau PC uji.</p>
+        <p class="cluster"><a class="button" href="/winy/">Buka halaman Winy</a></p>
+      </div>
+      <figure>
+        <img src="images/winy-settings.webp" width="1100" height="609" alt="Jendela Pengaturan milik Winy di Windows">
+        <figcaption>Pengaturan Winy.</figcaption>
+      </figure>
+    </section>
+
+    <section class="berlatar" aria-labelledby="judul-alur">
       <div class="container bagian">
+        <h2 id="judul-alur">n0z0 mengikuti data, bukan hanya membaca kebijakan</h2>
+        <p>Satu data pelanggan melewati enam tempat. Di setiap tempat ada pertanyaan yang harus dijawab dengan bukti.</p>
+        <ol class="alur">
+          <li>
+            <h3>Formulir pendaftaran</h3>
+            <p>Apakah tujuan dan dasar pemrosesannya jelas?</p>
+            <p class="tanda">Tanpa temuan</p>
+          </li>
+          <li class="ada-temuan">
+            <h3>Basis data pelanggan</h3>
+            <p>Apakah kegiatan ini terekam dan datanya dienkripsi?</p>
+            <p class="tanda">Temuan T-05</p>
+          </li>
+          <li class="ada-temuan">
+            <h3>Tim layanan</h3>
+            <p>Siapa yang bisa membuka data, dan siapa yang seharusnya tidak lagi?</p>
+            <p class="tanda">Temuan T-03</p>
+          </li>
+          <li class="ada-temuan">
+            <h3>Vendor email</h3>
+            <p>Apakah vendor berhenti saat pelanggan menarik persetujuan?</p>
+            <p class="tanda">Temuan T-02</p>
+          </li>
+          <li class="ada-temuan">
+            <h3>Cadangan data</h3>
+            <p>Apakah pemulihannya pernah diuji dan dicatat?</p>
+            <p class="tanda">Temuan T-06</p>
+          </li>
+          <li>
+            <h3>Pemusnahan</h3>
+            <p>Apakah data hilang dari semua salinan saat retensinya habis?</p>
+            <p class="tanda">Tanpa temuan</p>
+          </li>
+        </ol>
+        <p class="cluster"><a class="button" href="contoh-laporan.html">Baca contoh laporannya</a> <span class="catatan">Perusahaan dan angkanya rekaan.</span></p>
+      </div>
+    </section>
+
+    <section class="container bagian berdampingan" aria-labelledby="judul-cara">
         <h2 id="judul-cara">Cara n0z0 mengaudit</h2>
         <ol class="urutan">
           <li><strong>Rencana</strong><span>Tujuan, kriteria, dan ruang lingkup disepakati tertulis, termasuk hal yang tidak diperiksa.</span></li>
@@ -99,10 +162,9 @@
           <li><strong>Pelaporan</strong><span>Fakta dikonfirmasi dulu dengan tim Anda, lalu laporan dan ringkasan direksi diterbitkan.</span></li>
           <li><strong>Tindak lanjut</strong><span>Perbaikan diuji ulang. Temuan ditutup setelah ada buktinya.</span></li>
         </ol>
-      </div>
     </section>
 
-    <section class="container bagian" aria-labelledby="judul-tanya">
+    <section class="container bagian berdampingan" aria-labelledby="judul-tanya">
       <h2 id="judul-tanya">Pertanyaan sebelum memulai</h2>
       <div class="accordion">
         <details name="tanya">
@@ -124,26 +186,37 @@
       </div>
     </section>
 
-    <section class="container bagian dua-kolom">
-      <div>
-        <h2>Mulai dari asesmen mandiri</h2>
-        <p>Jawab 24 butir, lihat nilai per bidang, lalu unduh daftarnya untuk dibahas di rapat. Gratis, tanpa akun.</p>
-        <p><a class="button" href="asesmen.html">Buka asesmen</a></p>
-      </div>
-      <div id="privasi">
-        <h2>Privasi situs ini</h2>
-        <p>Situs ini tidak memasang cookie, analitik, atau formulir yang mengirim data. Jawaban asesmen disimpan di browser Anda dan kedaluwarsa setelah 90 hari.</p>
-        <p>Halaman dihosting di GitHub Pages dan memuat pustaka CrootJS dari jsDelivr. Kedua layanan itu menerima alamat IP pengunjung, seperti pada situs web mana pun.</p>
+    <section class="pita" aria-labelledby="judul-mulai">
+      <div class="container">
+        <h2 id="judul-mulai">Mulai dari asesmen mandiri</h2>
+        <div>
+          <p>Jawab 24 butir, lihat nilai per bidang, lalu unduh daftarnya untuk dibahas di rapat. Gratis, tanpa akun, dan jawabannya tidak keluar dari browser Anda.</p>
+          <p><a class="button terbalik" href="asesmen.html">Buka asesmen</a></p>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="container site-footer">
-    <p>n0z0, audit privasi dan keamanan. Isi situs ini bukan nasihat hukum. Diperiksa 27 Desember 2026.</p>
-    <ul>
-      <li><a href="regulasi.html#sumber">Sumber</a></li>
-      <li><a href="./#privasi">Privasi situs ini</a></li>
-    </ul>
+  <footer class="kaki">
+    <div class="container">
+      <div>
+        <p class="merek"><strong><a href="./">n0z0</a></strong></p>
+        <p>Produk audit privasi dan keamanan.</p>
+        <p class="catatan">Isi situs ini bukan nasihat hukum. Diperiksa 27 Desember 2026.</p>
+      </div>
+      <nav aria-label="Produk">
+        <h2>Produk</h2>
+        <ul><li><a href="./#produk">Isi n0z0</a></li><li><a href="contoh-laporan.html">Contoh laporan</a></li><li><a href="/winy/">Winy</a></li><li><a href="asesmen.html">Asesmen kesiapan</a></li></ul>
+      </nav>
+      <nav aria-label="Pelatihan">
+        <h2>Pelatihan</h2>
+        <ul><li><a href="pelatihan.html">Program</a></li><li><a href="materi.html">Materi</a></li><li><a href="kuis.html">Kuis</a></li></ul>
+      </nav>
+      <nav aria-label="Rujukan">
+        <h2>Rujukan</h2>
+        <ul><li><a href="regulasi.html">Regulasi</a></li><li><a href="regulasi.html#sumber">Sumber</a></li><li><a href="privasi.html">Privasi situs ini</a></li></ul>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
