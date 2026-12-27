@@ -33,6 +33,7 @@
     <p class="merek"><strong><a href="./">n0z0</a></strong> <span class="muted">Audit privasi dan keamanan</span></p>
     <nav aria-label="Utama"><ul>
       <li><a href="./#produk">Produk</a></li>
+      <li><a href="/winy/">Winy</a></li>
       <li><a href="pelatihan.html">Pelatihan</a></li>
       <li><a href="asesmen.html" aria-current="page">Asesmen</a></li>
       <li><a href="contoh-laporan.html">Laporan</a></li>
@@ -49,11 +50,16 @@
 
       <div class="asesmen">
         <form id="form-asesmen">
+          <div class="progres">
+            <span id="progres-teks"></span>
+            <a href="#judul-ringkasan">Lihat nilai</a>
+            <progress id="progres-batang" max="24" value="0" aria-hidden="true"></progress>
+          </div>
           <div id="daftar-soal"></div>
         </form>
         <aside class="ringkasan" aria-labelledby="judul-ringkasan">
           <h2 id="judul-ringkasan">Nilai kesiapan</h2>
-          <p class="nilai" id="nilai-total">Belum ada</p>
+          <p class="nilai kosong" id="nilai-total">Belum dinilai</p>
           <p id="jumlah-terjawab" role="status"></p>
           <ul class="per-bidang" id="per-bidang"></ul>
           <p class="cluster">

@@ -57,7 +57,8 @@ function gambarSoal(soal) {
     const pilihan = Object.entries(PILIHAN)
         .map(([nilai, teks]) => `<label><input type="radio" name="${soal.id}" value="${nilai}"> ${teks}</label>`).join("");
     return `<fieldset class="soal"><legend>${soal.id}. ${soal.tanya}</legend>
-        <p class="catatan">Bukti yang dicari: ${soal.bukti} Acuan: ${soal.acuan}.</p>
+        <p><b>Bukti:</b> ${soal.bukti}</p>
+        <p><b>Acuan:</b> ${soal.acuan}</p>
         <div>${pilihan}</div></fieldset>`;
 }
 
@@ -75,7 +76,10 @@ function perbarui() {
     const jawaban = bacaJawaban();
     const terjawab = Object.keys(jawaban).length;
     const total = persen(SEMUA, jawaban);
-    setInnerText("nilai-total", total === null ? "Belum ada" : `${total}%`);
+    setInnerText("nilai-total", total === null ? "Belum dinilai" : `${total}%`);
+    container("nilai-total").classList.toggle("kosong", total === null);
+    setInnerText("progres-teks", `${terjawab} dari ${SEMUA.length} terjawab`);
+    container("progres-batang").value = terjawab;
     setInnerText("jumlah-terjawab", `${terjawab} dari ${SEMUA.length} butir terjawab`);
     setInner("per-bidang", BIDANG.map(b => {
         const nilai = persen(SEMUA.filter(s => s.id[0] === b.kode), jawaban);
