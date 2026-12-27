@@ -65,7 +65,8 @@ p, li, dd { max-width: 70ch; }
 .lembar dl > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); border-top: 1px solid var(--croot-border); }
 .lembar dt { padding: 0.7rem 1rem; font-weight: 600; background: var(--bidang); }
 .lembar dd { margin: 0; padding: 0.7rem 1rem; }
-.lembar dd > ol { margin: 0; padding-left: 1.3rem; }
+.lembar dd > p { margin: 0; }
+.lembar dd > ul { margin: 0.4rem 0 0; padding-left: 1.3rem; }
 .winy figcaption, .temuan figcaption { margin-top: 0.6rem; font-size: 0.9rem; color: var(--croot-muted); }
 /* Layanan */
 .bagian-judul { padding-top: clamp(2rem, 5vw, 4rem); }
