@@ -48,13 +48,20 @@
       </div>
       <figure class="temuan">
         <div class="lembar">
-          <p class="lembar-kepala"><span>Temuan n0z0, T-03</span><span>Risiko tinggi</span></p>
+          <p class="lembar-kepala"><span>Temuan n0z0, T-07</span><span>Risiko kritis</span></p>
           <dl>
-            <div><dt>Kriteria</dt><dd>Kebijakan akses: akun dicabut paling lambat satu hari kerja setelah karyawan keluar.</dd></div>
-            <div><dt>Kondisi</dt><dd>7 dari 25 akun karyawan yang keluar pada Januari–Juni masih aktif saat diuji.</dd></div>
-            <div><dt>Penyebab</dt><dd>HR mengirim daftar karyawan keluar ke TI sebulan sekali lewat email.</dd></div>
-            <div><dt>Dampak</dt><dd>Mantan karyawan masih dapat membuka data 12.000 pelanggan.</dd></div>
-            <div><dt>Rekomendasi</dt><dd>Hubungkan status karyawan di sistem HR dengan pencabutan akun otomatis.</dd></div>
+            <div><dt>Kriteria</dt><dd>Dokumen internal tidak boleh diunggah ke situs publik.</dd></div>
+            <div><dt>Kondisi</dt><dd>PDF berisi data 1.200 pelanggan terbuka di Scribd. Berkas itu diunggah dari laptop kerja karyawan yang masih aktif.</dd></div>
+            <div><dt>Penyebab</dt><dd>Laptop dipinjam keluarga di rumah untuk mengunduh dokumen dari Scribd. Scribd menawarkan unduhan dengan mengunggah dokumen, dan yang terunggah PDF kantor.</dd></div>
+            <div><dt>Dampak</dt><dd>Orang lain bisa membaca dan mengunduh data pelanggan. Salinan yang sudah diunduh tidak bisa ditarik lagi.</dd></div>
+            <div><dt>Rekomendasi</dt><dd>
+              <p>Pasang <a href="/winy/">Winy</a> di laptop kerja, lalu buka <span lang="en">Upload guard</span> di pengaturannya:</p>
+              <ol>
+                <li>Blokir Scribd dan situs sejenis di Chrome dan Edge.</li>
+                <li>Nyalakan peringatan sebelum unggah, yang juga bekerja di Firefox, Brave, dan Opera.</li>
+                <li>Tambahkan situs berbagi dokumen lain ke daftarnya.</li>
+              </ol>
+            </dd></div>
           </dl>
         </div>
         <figcaption>Contoh rekaan. n0z0 menulis setiap temuan dengan lima unsur ini.</figcaption>
@@ -102,6 +109,7 @@
         <ul>
           <li>Winy tidak punya telemetri. Kapan ia memakai jaringan <a href="https://github.com/n0z0/winy/blob/main/CODE_SIGNING.md#privacy">ditulis terbuka</a>.</li>
           <li>Pengaturan telemetri yang lama disimpan dulu, jadi bisa dikembalikan.</li>
+          <li>Winy memperingatkan sebelum berkas diunggah ke Scribd dan situs sejenis, dan bisa memblokir situsnya di Chrome dan Edge.</li>
           <li>Update otomatis dicek tanda tangannya sebelum dipasang.</li>
         </ul>
         <p><b>Yang tetap terhubung ke Microsoft:</b> Windows Update, Defender, dan SmartScreen. Tanpa ketiganya PC lebih mudah diserang.</p>
@@ -131,8 +139,8 @@
           </li>
           <li class="ada-temuan">
             <h3>Tim layanan</h3>
-            <p>Siapa yang bisa membuka data, dan siapa yang seharusnya tidak lagi?</p>
-            <p class="tanda">Temuan T-03</p>
+            <p>Siapa yang masih bisa membuka data, termasuk lewat laptop yang dibawa pulang?</p>
+            <p class="tanda">Temuan T-03 dan T-07</p>
           </li>
           <li class="ada-temuan">
             <h3>Vendor email</h3>
